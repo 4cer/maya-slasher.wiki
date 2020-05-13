@@ -4,12 +4,12 @@
 * Tryb gry: singleplayer/multiplayer
 * Cena: 199.00 zł
 ## Wymagania sprzętowe: 
-PC:<br>
+### PC:
 <strong>Ultra:</strong> (4K / 60 FPS) Intel Core i9-9900K 3.6 GHz / AMD Ryzen 7 3700X 3.6 GHz, 16 GB RAM, karta grafiki 11 GB GeForce RTX 2080 Ti lub lepsza, 50 GB HDD, Windows 10 64-bit <br>
 <strong>Rekomendowane:</strong> Intel Core i7-6700K 4.0 GHz / AMD Ryzen 7 1800X 3.6 GHz, 16 GB RAM, karta grafiki 8 GB GeForce GTX 1080 / Radeon RX Vega 56 lub lepsza, 50 GB HDD, Windows 10 64-bit <br>
 <strong>Minimalne:</strong> Intel Core i5 3.3 GHz / AMD Ryzen 3 3.1 GHz, 8 GB RAM, karta grafiki 4 GB GeForce GTX 970 / Radeon R9 290 lub lepsza, 50 GB HDD, Windows 7/10 64-bit <br>
-lub XBOX One: 50 GB wolnego miejsca na dysku<br>
-lub PlayStation 4: 50 GB wolnego miejsca na dysku
+### XBOX One: 50 GB wolnego miejsca na dysku<br>
+### PlayStation 4: 50 GB wolnego miejsca na dysku
 
 ## Wymagania organizacyjne: 
 * Reklamowanie gry miesiąc przed premierą
