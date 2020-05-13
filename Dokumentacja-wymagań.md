@@ -8,5 +8,5 @@ Jako narzędzie badanie wymaganych cech produktu końcowego, wykorzystane zosta�
 [LINK] <br>
 Na podstawie wyższej analizy, można było określić istotę problemów, które system musi rozwiązać aby jego konstrukcja nie była przeszkodą w użytkowaniu.
 ## Wymagania niefunkcjonalne
-[LINK] <br>
+[[LINK]](https://github.com/4cer/maya-slasher/wiki/Specyfikacja-wymaga%C5%84-niefunkcjonalnych) <br>
 Na podstawie analizy rynku docelowego określono segment będący obiektem rozważań. Na tej podstawie spekulatywnie dokonano ustalenia wymagań niefunkcjonalnych systemu.
