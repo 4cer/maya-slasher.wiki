@@ -19,3 +19,8 @@
   
   LOREM IPSUM
 </details>
+<details>
+  <summary>Transakcje w sklepie</summary>
+  
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/3b956096047a939628ffec739dc41525e217fa30/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bcidiagramy%20BPMN/Diagram_Transakcji.svg)
+</details>
