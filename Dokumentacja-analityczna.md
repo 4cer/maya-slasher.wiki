@@ -7,17 +7,17 @@
 <details>
   <summary>Postęp gracza</summary>
   
-  LOREM IPSUM
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bcidiagramy%20BPMN/Leveling.png)
 </details>
 <details>
   <summary>Sekwencje</summary>
   
-  LOREM IPSUM
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bcidiagramy%20BPMN/diagram%20sekwencji.png)
 </details>
 <details>
   <summary>Tworzenie postaci</summary>
   
-  LOREM IPSUM
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bcidiagramy%20BPMN/Tworzenie%20Postaci.png)
 </details>
 <details>
   <summary>Transakcje w sklepie</summary>
