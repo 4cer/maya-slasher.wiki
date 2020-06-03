@@ -15,4 +15,4 @@
 * **quest** - zadanie do wykonania dla gracza w zamian za łup <BR>
 * **asset** - elementarna kategoria obiektów prostych z których składa się gra (np. tektura, model, dźwięk) <BR>
 * **tekstura** - [bitmapa](https://pl.wikipedia.org/wiki/Bitmapa) definiująca określony aspekt powierzchni obiektu <BR>
-* **model** - zbiór siatek definiująca trójwymiarowy kształt obiektu w grze <BR>
+* **model** - zbiór siatek definiujących trójwymiarowy kształt obiektu w grze <BR>
