@@ -13,6 +13,6 @@
 **klasa postaci** - określony zestaw umiejętności i punktów życia i many,
 	najczęście powiązany z historią świata gry <BR>
 **quest** - zadanie do wykonania dla gracza w zamian za łup <BR>
-**asset** - elementarna kategoria obiektów prostych z których sklada się gra(np. tektura, model, dzwięk) <BR>
+**asset** - elementarna kategoria obiektów prostych z których składa się gra (np. tektura, model, dzwięk) <BR>
 **tekstura** - bitmapa definiująca określony aspekt powierzchni obiektu <BR>
 **model** - zbiór siatek definiująca trójwymiarowy kształt obiektu w grze <BR>
