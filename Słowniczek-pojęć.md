@@ -1,18 +1,18 @@
-**mana** - energia magiczna, zużywana przy określonych rodzajach ataku(np. umiejętność) <BR>
-**zdrowie/życie** - punkty żywotności postaci, po utracie wszystkich postać umiera <BR>
-**mob/potwór** - byt w grze, przeciwnik gracza <BR>
-**mod** - modyfikacja, wprowadza zmiany graficzne lub w mechanice gry <BR>
-**xp** - expeirence points, punkty doświadczenia <BR>
-**levelowanie** -  zdobywanie punktów doświadczenia i poziomów doświadczenia 
+* **mana** - energia magiczna, zużywana przy określonych rodzajach ataku(np. umiejętność) <BR>
+* **zdrowie/życie** - punkty żywotności postaci, po utracie wszystkich postać umiera <BR>
+* **mob/potwór** - byt w grze, przeciwnik gracza <BR>
+* **mod** - modyfikacja, wprowadza zmiany graficzne lub w mechanice gry <BR>
+* **xp** - expeirence points, punkty doświadczenia <BR>
+* **levelowanie** -  zdobywanie punktów doświadczenia i poziomów doświadczenia 
 	np. przez zabijanie potworów, wykonywanie questów <BR>
-**umiejętność** - atak specjalny, zużywa manę, jest przypisana określonym klasom postaci <BR>
-**atrybut** - wzmocnienia podtsawowych statystyk gracza np. życie, mana <BR>
-**runa** - przedmiot magiczny, działanie podobne do umiejętności, 
+* **umiejętność** - atak specjalny, zużywa manę, jest przypisana określonym klasom postaci <BR>
+* **atrybut** - wzmocnienia podtsawowych statystyk gracza np. życie, mana <BR>
+* **runa** - przedmiot magiczny, działanie podobne do umiejętności, 
 	lecz znacznie potężniejsze <BR>
-**łup/loot** - przedmioty zdobywane przez gracza(ekwipunek, waluta) <BR>
-**klasa postaci** - określony zestaw umiejętności i punktów życia i many,
+* **łup/loot** - przedmioty zdobywane przez gracza(ekwipunek, waluta) <BR>
+* **klasa postaci** - określony zestaw umiejętności i punktów życia i many,
 	najczęście powiązany z historią świata gry <BR>
-**quest** - zadanie do wykonania dla gracza w zamian za łup <BR>
-**asset** - elementarna kategoria obiektów prostych z których składa się gra (np. tektura, model, dzwięk) <BR>
-**tekstura** - bitmapa definiująca określony aspekt powierzchni obiektu <BR>
-**model** - zbiór siatek definiująca trójwymiarowy kształt obiektu w grze <BR>
+* **quest** - zadanie do wykonania dla gracza w zamian za łup <BR>
+* **asset** - elementarna kategoria obiektów prostych z których składa się gra (np. tektura, model, dzwięk) <BR>
+* **tekstura** - bitmapa definiująca określony aspekt powierzchni obiektu <BR>
+* **model** - zbiór siatek definiująca trójwymiarowy kształt obiektu w grze <BR>
