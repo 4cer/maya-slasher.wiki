@@ -2,7 +2,7 @@
 <details>
   <summary>System walki</summary>
   
-  ![](https://raw.githubusercontent.com/4cer/maya-slasher/a1b74fe73299f23e4d454cabaf61fc7643d8a006/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bcidiagramy%20BPMN/Diagram%20systemu%20walki.svg)
+  ![](https://github.com/4cer/maya-slasher/blob/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/Levelowanie.png)
 </details>
 <details>
   <summary>Postęp gracza</summary>
