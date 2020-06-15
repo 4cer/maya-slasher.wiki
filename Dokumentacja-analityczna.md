@@ -24,3 +24,9 @@
   
   ![](https://raw.githubusercontent.com/4cer/maya-slasher/9ccfbd6cdeed96c89cb89c1636741b9941f0113d/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bcidiagramy%20BPMN/Diagram_Transakcji.svg)
 </details>
+
+// WDROŻENIA
+
+// STANÓW
+
+// OBIEKTÓW
