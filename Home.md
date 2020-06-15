@@ -11,3 +11,4 @@ Maya Slasher to gra polegająca na przetrwaniu fal proceduralnie generowanych pr
 ## Dokumentacja Deweloperska:
 [Dokumentacja wymagań](https://github.com/4cer/maya-slasher/wiki/Dokumentacja-wymaga%C5%84) <br>
 [Dokumentacja analityczna](https://github.com/4cer/maya-slasher/wiki/Dokumentacja-analityczna)
+[Dokumentacja projektowa i wdrożeniowa](https://github.com/4cer/maya-slasher/wiki/Dokumentacja-projektowa-i-wdro%C5%BCeniowa)
