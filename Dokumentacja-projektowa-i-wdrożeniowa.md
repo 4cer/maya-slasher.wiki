@@ -7,8 +7,7 @@
 
 <details>
   <summary>Wejście do gry</summary>
-  
-  IMAGEPLACEHOLDER - fix dis shite, need .svg or else
+ ![]( https://github.com/4cer/maya-slasher/blob/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/c.%20diagramy%20stan%C3%B3w/diagramStanu%20-%20wchodzenie%20do%20gry.png?raw=true)
 </details>
 
 ### Diagram Wdrożenia
