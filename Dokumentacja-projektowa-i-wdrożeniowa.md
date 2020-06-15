@@ -22,5 +22,5 @@
 <details>
   <summary>Obiekty systemu Data Oriented Design</summary>
   
-  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/a.%20diagramy%20obiekt%C3%B3w/diagram%20obiektow.svg)
+  ![](https://github.com/4cer/maya-slasher/blob/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/a.%20diagramy%20obiekt%C3%B3w/diagram%20obiektow.png?raw=true)
 </details>
