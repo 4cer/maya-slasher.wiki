@@ -11,6 +11,19 @@
   ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/c.%20diagramy%20stan%C3%B3w/diagramStanu%20-%20wchodzenie%20do%20gry.svg)
 </details>
 
+### Diagramy Sekwencji
+<details>
+  <summary>Diagram zdobywania poziomu</summary>
+  
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/b.%20diagramy%20sekwencji%20lub%20wsp%C3%B3%C5%82pracy/diagram%20zdobywania%20poziomu.svg)
+</details>
+
+<details>
+  <summary>Diagram Sprzedaży</summary>
+  
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/b.%20diagramy%20sekwencji%20lub%20wsp%C3%B3%C5%82pracy/sprzeda%C5%BC%20sekwencji.svg)
+</details>
+
 ### Diagram Wdrożenia
 <details>
   <summary>Wdrożenie z wykorzystaniem platformy Steam</summary>
