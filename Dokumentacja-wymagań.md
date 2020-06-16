@@ -9,7 +9,7 @@ Na podstawie powyższej analizy, można było określić istotę problemów, kt�
 <details>
   <summary>Diagram</summary>
   
-  ![Graf:](https://raw.githubusercontent.com/4cer/maya-slasher/master/1.%20Dokumentacja%20wymaga%C5%84/a.%20diagram%20przypadk%C3%B3w%20uzycia/diagram_przypadkow_uzycia2x.png)
+  ![Graf:](https://raw.githubusercontent.com/4cer/maya-slasher/master/1.%20Dokumentacja%20wymaga%C5%84/a.%20diagram%20przypadk%C3%B3w%20uzycia/diagram_przypadkow_uzycia.svg)
 </details>
 
 ## Wymagania niefunkcjonalne
