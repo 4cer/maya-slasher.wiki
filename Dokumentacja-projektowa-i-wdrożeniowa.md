@@ -28,7 +28,7 @@
 <details>
   <summary>Wdrożenie z wykorzystaniem platformy Steam</summary>
   
-  ![](https://raw.githubusercontent.com/4cer/maya-slasher/0c0c5c61cb7f1faa7575b6ac93f18ae9702f68c1/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/d.%20diagramy%20wdro%C5%BCeniowe/MayaWdrozenieDiag.svg)
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/3.%20dokumentacja%20projektowa%20i%20wdro%C5%BCeniowa/d.%20diagramy%20wdro%C5%BCeniowe/MayaWdrozenieDiag.svg)
 </details>
 
 ### Diagram Obiektów
