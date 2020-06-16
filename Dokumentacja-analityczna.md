@@ -7,17 +7,17 @@
 <details>
   <summary>Postęp gracza</summary>
   
-  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/Levelowanie.png)
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/Levelowanie.svg)
 </details>
 <details>
   <summary>Sekwencje</summary>
   
-  ![](https://github.com/4cer/maya-slasher/blob/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/diagram%20sekwencji.png?raw=true)
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/diagram%20sekwencji.svg)
 </details>
 <details>
   <summary>Tworzenie postaci</summary>
   
-  ![](https://github.com/4cer/maya-slasher/blob/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/tworzenie%20postaci.png?raw=true)
+  ![](https://raw.githubusercontent.com/4cer/maya-slasher/master/2.%20Dokumentacja%20analityczna/b.%20diagramy%20aktywno%C5%9Bci/tworzenie%20postaci.svg)
 </details>
 <details>
   <summary>Transakcje w sklepie</summary>
